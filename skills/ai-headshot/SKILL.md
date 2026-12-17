@@ -17,6 +17,8 @@ metadata:
 
 # AI Headshot
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng tạo và chuẩn hóa prompt/quy trình chụp ảnh chân dung nghề nghiệp (executive headshot) cho LinkedIn, hồ sơ năng lực, website công ty và báo chí, đạt chuẩn nhiếp ảnh chân dung 85mm với biểu cảm tự tin và độ chân thực da tự nhiên.
 
 ## Khi nào kích hoạt (When to Use)

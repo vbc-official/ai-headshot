@@ -42,14 +42,14 @@ Kỹ năng tạo và chuẩn hóa prompt/quy trình chụp ảnh chân dung ngh�
 
 ### Bước 1: Định chuẩn khung hình & Ống kính (85mm f/1.8 Framing)
 - Thiết lập giả lập tiêu cự **85mm f/1.8** hoặc **105mm f/2.0** để nén phối cảnh khuôn mặt cân đối, tránh méo mũi/trán như góc rộng điện thoại.
-- Khung cắt **Head-and-Shoulders** (từ đỉnh đầu đến giữa ngực), mắt đặt tại đường 1/3 phía trên; vai hơi xoay 10–15° và mặt hướng thẳng vào ống kính để tạo kết nối tin cậy.
+- Khung cắt **Head-and-Shoulders** (từ đỉnh đầu đến giữa ngực), mắt đặt tại đường 1/3 phía trên; vai hơi xoay 10-15° và mặt hướng thẳng vào ống kính để tạo kết nối tin cậy.
 - Chừa khoảng thở (headroom) 10% phía trên đầu để không bị chật khung khi cắt avatar tròn trên LinkedIn.
 
 ### Bước 2: Thiết lập sơ đồ ánh sáng (Lighting Setup)
 Chọn 1 trong 3 sơ đồ theo định vị cá nhân:
-- **Rembrandt Lighting:** Đèn chính góc 45° tạo tam giác sáng nhỏ dưới mắt bên tối — phù hợp CEO, nhà sáng lập, diễn giả cần chiều sâu và sự chững chạc.
-- **Butterfly (Paramount) Lighting:** Đèn chính đặt cao ngay trục camera tạo bóng nhẹ dưới mũi — tôn đường nét hài hòa, phù hợp tư vấn viên, lãnh đạo nữ, ngành dịch vụ cao cấp.
-- **Soft Studio (Clamshell/Octabox):** Ánh sáng dịu đều hai bên kèm hắt sáng nhẹ từ dưới — an toàn, hiện đại, thân thiện cho LinkedIn và đội ngũ công ty.
+- **Rembrandt Lighting:** Đèn chính góc 45° tạo tam giác sáng nhỏ dưới mắt bên tối - phù hợp CEO, nhà sáng lập, diễn giả cần chiều sâu và sự chững chạc.
+- **Butterfly (Paramount) Lighting:** Đèn chính đặt cao ngay trục camera tạo bóng nhẹ dưới mũi - tôn đường nét hài hòa, phù hợp tư vấn viên, lãnh đạo nữ, ngành dịch vụ cao cấp.
+- **Soft Studio (Clamshell/Octabox):** Ánh sáng dịu đều hai bên kèm hắt sáng nhẹ từ dưới - an toàn, hiện đại, thân thiện cho LinkedIn và đội ngũ công ty.
 
 ### Bước 3: Chuẩn hóa trang phục & Phông nền (Wardrobe & Backdrop)
 | Ngành nghề / Vị trí | Trang phục khuyến nghị | Phông nền tương thích |
@@ -84,18 +84,18 @@ Chọn 1 trong 3 sơ đồ theo định vị cá nhân:
 
 ## Tiêu chuẩn chất lượng & Kiểm chứng (Validation Checklist)
 
-- [ ] **Thông số ống kính rõ ràng:** Có mô tả framing đầu–vai và hiệu ứng tiêu cự `85mm` (không méo mặt).
+- [ ] **Thông số ống kính rõ ràng:** Có mô tả framing đầu-vai và hiệu ứng tiêu cự `85mm` (không méo mặt).
 - [ ] **Ánh sáng có chủ đích:** Nêu rõ kiểu ánh sáng (Rembrandt / Butterfly / Soft Studio) và vị trí catchlight trong mắt.
 - [ ] **Không bị "plastic skin":** Prompt có từ khóa giữ lỗ chân lông/nếp nhăn tự nhiên; Negative Prompt chặn `over-smoothed, airbrushed, CGI`.
 - [ ] **Phù hợp ngữ cảnh doanh nghiệp:** Trang phục vừa vặn, phông nền trung tính không gây xao nhãng; đối chiếu mẫu tại [references/templates.md](./references/templates.md).
 
 ### Tham số công cụ & Xuất ảnh (Export & Tooling Specs)
 - **Tỷ lệ chuẩn:** `4:5` (`1080x1350 px`) cho bài đăng LinkedIn/hồ sơ PR, `1:1` (`800x800 px` trở lên) cho ảnh đại diện CV và LinkedIn.
-- **Midjourney / Flux:** Dùng `--style raw` (tránh hiệu ứng quá bóng bẩy), `--cref` giữ nhận diện với trọng số `0.75–0.85`.
+- **Midjourney / Flux:** Dùng `--style raw` (tránh hiệu ứng quá bóng bẩy), `--cref` giữ nhận diện với trọng số `0.75-0.85`.
 - **Kiểm tra hậu kỳ:** Phóng to 100% vùng mắt, răng và cổ áo để đảm bảo không có lỗi đối xứng hoặc chi tiết thừa.
 - **Màu sắc:** Xuất profile màu `sRGB` để không bị xỉn màu da khi tải lên trình duyệt web và ứng dụng di động.
 - **Đồng bộ đội ngũ:** Khi tạo ảnh cho nhiều thành viên công ty, giữ cố định 1 phông nền (`warm-gray` hoặc `slate-gray`) và 1 sơ đồ ánh sáng (`Soft Studio`) để trang "Đội ngũ" đồng nhất.
-- **Cập nhật định kỳ:** Nên làm mới ảnh headshot mỗi 1–2 năm hoặc khi thay đổi kiểu tóc/kính mắt đáng kể để giữ tính nhận diện thực tế khi gặp đối tác.
-- **Kính cận:** Nếu đeo kính, tránh góc đèn thẳng mặt gây lóa tròng; đặt đèn chếch 30–45° và ghi rõ `anti-reflective glasses, clear eyes visible`.
+- **Cập nhật định kỳ:** Nên làm mới ảnh headshot mỗi 1-2 năm hoặc khi thay đổi kiểu tóc/kính mắt đáng kể để giữ tính nhận diện thực tế khi gặp đối tác.
+- **Kính cận:** Nếu đeo kính, tránh góc đèn thẳng mặt gây lóa tròng; đặt đèn chếch 30-45° và ghi rõ `anti-reflective glasses, clear eyes visible`.
 - **Tóc & Râu:** Mô tả gọn gàng (`neat groomed beard, stray hairs tamed`) để tổng thể chuyên nghiệp mà vẫn tự nhiên.
 - **Tương thích nền tối/sáng:** Nếu dùng cho slide thuyết trình nền tối, ưu tiên phông xám than và ánh sáng viền vai rõ để chủ thể không bị chìm.

@@ -1,4 +1,4 @@
-# AI Headshot — Templates & Worked Example
+# AI Headshot - Templates & Worked Example
 
 Tài liệu cung cấp các mẫu prompt nhiếp ảnh chân dung doanh nghiệp (Executive Headshot) và ví dụ thực tế cho kỹ năng **AI Headshot**.
 
@@ -45,7 +45,7 @@ harsh under-chin shadow, plastic skin, excessive teeth, crooked lapel, blurry ey
 **Yêu cầu người dùng:** *"Anh là giám đốc kinh doanh B2B, 38 tuổi, tóc ngắn gọn, da hơi ngăm khỏe khoắn. Cần ảnh LinkedIn nhìn chững chạc, đáng tin cậy nhưng không bị cứng nhắc quá."*
 
 ### 1. Thiết lập nhiếp ảnh đề xuất
-- **Ống kính & Khung hình:** `85mm f/1.8`, khung đầu–vai (tỷ lệ `4:5` tối ưu hiển thị trên feed và avatar LinkedIn).
+- **Ống kính & Khung hình:** `85mm f/1.8`, khung đầu-vai (tỷ lệ `4:5` tối ưu hiển thị trên feed và avatar LinkedIn).
 - **Ánh sáng:** **Rembrandt nhẹ (45° key light)** giúp tạo khối khuôn mặt nam tính, chững chạc mà vẫn giữ nét gần gũi.
 - **Trang phục:** Vest xanh navy đậm không cà vạt kết hợp sơ mi trắng cổ mở 1 nút (chuyên nghiệp, hiện đại, tránh cảm giác quá gò bó).
 

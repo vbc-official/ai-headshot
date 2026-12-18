@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-headshot",
   "homepage": "https://github.com/vbc-official",
-  "description": "Create professional business portrait headshots. Tạo ảnh chân dung cho hồ sơ nghề nghiệp. Target: Executives / Doanh nhân.",
+  "description": "Create professional business portrait headshots | Tạo ảnh chân dung cho hồ sơ nghề nghiệp",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Doanh nhân, quản lý, chuyên gia hoặc ứng viên cần ảnh chân dung chuyên nghiệp cho LinkedIn, CV, hồ sơ diễn giả, bài PR",

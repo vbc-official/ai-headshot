@@ -55,6 +55,14 @@ Copy `skills/ai-headshot/` into `~/.gemini/config/skills/`, `~/.claude/skills/`,
 - *"Người dùng chỉ có ảnh chụp đời thường/du lịch và muốn chuyển đổi bối cảnh, ánh sáng, trang phục sang chuẩn studio doanh nghiệp"*
 - *"Người dùng cần xử lý lỗi ảnh AI thường gặp: da láng mịn như nhựa (plastic skin), ánh mắt vô hồn, cổ áo lệch hoặc phông nền giả tạo"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Create professional business portrait headshots
+- **Target Audience:** Executives
+- **Operating Manual:** See [skills/ai-headshot/SKILL.md](./skills/ai-headshot/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-headshot to create professional business portrait headshots."*
+
 ---
 
 ## License / Giấy phép

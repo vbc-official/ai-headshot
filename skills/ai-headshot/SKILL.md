@@ -1,7 +1,7 @@
 ---
 name: ai-headshot
 description: >-
-  Use when applying AI Headshot: Tạo ảnh chân dung nghề nghiệp (LinkedIn, CV, hồ sơ doanh nhân) với ánh sáng studio chuẩn, trang phục lịch sự và làn da tự nhiên không giả nhựa.
+  Use when you need to create professional business portrait headshots | Kích hoạt khi cần tạo ảnh chân dung cho hồ sơ nghề nghiệp.
 ---
 
 # AI Headshot

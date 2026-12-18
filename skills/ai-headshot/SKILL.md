@@ -1,18 +1,7 @@
 ---
 name: ai-headshot
-description: "Tạo ảnh chân dung nghề nghiệp (LinkedIn, CV, hồ sơ doanh nhân) với ánh sáng studio chuẩn, trang phục lịch sự và làn da tự nhiên không giả nhựa."
-metadata:
-  code: "AI-36"
-  title: "AI Headshot"
-  group: "Dễ lan truyền"
-  priority: null
-  score: null
-  target_users: "Doanh nhân"
-  menu_categories:
-    - "Trending"
-    - "Design"
-    - "Business"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Headshot: Tạo ảnh chân dung nghề nghiệp (LinkedIn, CV, hồ sơ doanh nhân) với ánh sáng studio chuẩn, trang phục lịch sự và làn da tự nhiên không giả nhựa.
 ---
 
 # AI Headshot
